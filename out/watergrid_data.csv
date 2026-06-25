@@ -1,0 +1,24 @@
+WATERGRID PIPELINE DATA
+RecordType,PipelineID,Source,Destination,CapacityLitres,FlowCost,Status
+PIPELINE,69,water,nunna,1000,45,empty
+PIPELINE,101,Reservoir-A,Zone-1,5000,4,Active
+PIPELINE,102,Reservoir-A,Zone-2,4200,5,Maintenance
+PIPELINE,103,Reservoir-B,Zone-3,3500,7,Active
+
+WATERGRID RESERVOIR AND ZONE DATA
+RecordType,ReservoirIndex,ReservoirOrZoneName
+
+WATERGRID NETWORK CONNECTION DATA
+RecordType,FromReservoirIndex,ToReservoirIndex,FlowCost
+
+WATERGRID USAGE DATA
+RecordType,RegionID,RegionName,UsageLitres
+
+WATERGRID LEAK COMPLAINT DATA
+RecordType,ComplaintText
+
+WATERGRID CRITICAL LEAK DATA
+RecordType,PipelineID,Severity,Location
+
+WATERGRID MAINTENANCE DATA
+RecordType,TaskName,StartTime,EndTime
